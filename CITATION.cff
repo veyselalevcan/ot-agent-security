@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "OT Agent Security: layered defences for LLM agents in industrial control"
+type: software
+authors:
+  - family-names: Alevcan
+    given-names: Veysel
+    affiliation: "Lusofona University and PDMFC"
+license: Apache-2.0
+repository-code: "https://github.com/veyselalevcan/ot-agent-security"
+keywords:
+  - LLM agents
+  - prompt injection
+  - operational technology
+  - industrial control systems
+  - layered defence

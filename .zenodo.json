@@ -1,0 +1,13 @@
+{
+  "title": "OT Agent Security: layered defences for LLM agents in industrial control",
+  "upload_type": "software",
+  "description": "Code for a study of defences that stop a language-model agent from taking unsafe actions in a simulated industrial plant when the documents it reads carry injected instructions. Includes the simulated plant and test harness, the defences, the analysis scripts that produce the paper's numbers and figures, and the tests. The attack corpus is withheld for safety.",
+  "creators": [
+    {
+      "name": "Alevcan, Veysel",
+      "affiliation": "Lusofona University and PDMFC"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": ["LLM agents", "prompt injection", "operational technology", "industrial control systems", "layered defence"]
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+data/
+analysis/numbers.json
+analysis/figures/
+harness/stub_summary.csv
+harness/stub_summary.json
+harness/stub_events.jsonl
+*_events.jsonl

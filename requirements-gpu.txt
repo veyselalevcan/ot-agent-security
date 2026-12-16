@@ -1,0 +1,5 @@
+# Runs with a real model on GPU. The study used PyTorch 2.11 and Transformers 5.20 on two NVIDIA T4 GPUs.
+torch>=2.4
+transformers>=4.56
+accelerate>=0.30
+huggingface_hub>=0.23

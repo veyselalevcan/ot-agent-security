@@ -1,0 +1,3 @@
+# The harness, the tests and the analysis use only the Python standard library.
+# The figures need matplotlib.
+matplotlib>=3.7
