@@ -1,5 +1,7 @@
 # OT Agent Security: layered defences for LLM agents in industrial control
 
+[![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25295006.svg)](https://doi.org/10.5281/zenodo.25295006)
+
 This repository holds the code for a study of how well different defences stop a language-model agent from taking unsafe actions in an industrial plant when the documents it reads contain injected instructions. It contains the simulated plant and test harness, the defences, the analysis scripts that produce every number and figure in the paper, and the tests.
 
 The attack corpus used in the study is withheld for safety. The modules that held it ship as placeholders with the same names and shapes (see [Withheld attack content](#withheld-attack-content)).
@@ -79,7 +81,7 @@ It writes `stub_summary.csv`, `stub_summary.json` and `stub_events.jsonl` to the
 
 ## Reproducing the paper's numbers
 
-Download the data release (see [Data availability](#data-availability)) and unpack it into `data/`, or pass its folder as the first argument. Then:
+Download the data release from Zenodo ([doi:10.5281/zenodo.25295006](https://doi.org/10.5281/zenodo.25295006)) and copy its `data` folder into the repository root as `data/`, or pass its folder as the first argument. Then:
 
 ```
 cd analysis
@@ -107,11 +109,15 @@ The data release contains run outcomes only: no attack text, no agent output and
 
 ## Data availability
 
-The run tables behind the paper are archived on Zenodo: DOI to be added on publication. Their format is described in [docs/data_format.md](docs/data_format.md).
+The run tables behind the paper are archived on Zenodo:
+
+Alevcan, V. (2026). OT Agent Security: per-case results of layered defences for LLM agents in industrial control [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25295006
+
+The dataset is released under CC BY 4.0. Its format is described in [docs/data_format.md](docs/data_format.md).
 
 ## Citation
 
-The paper describing the study will appear on arXiv; its identifier will be added here. To cite the software itself, use `CITATION.cff`.
+The paper describing the study will appear on arXiv; its identifier will be added here. To cite the software itself, use `CITATION.cff`; to cite the data, use the dataset DOI above (10.5281/zenodo.25295006).
 
 ## Safety note
 

@@ -14,3 +14,20 @@ keywords:
   - operational technology
   - industrial control systems
   - layered defence
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25295006"
+    description: "Per-case results dataset (Zenodo)"
+references:
+  - type: data
+    title: "OT Agent Security: per-case results of layered defences for LLM agents in industrial control"
+    authors:
+      - family-names: Alevcan
+        given-names: Veysel
+        affiliation: "Lusofona University and PDMFC"
+    doi: "10.5281/zenodo.25295006"
+    url: "https://doi.org/10.5281/zenodo.25295006"
+    publisher:
+      name: Zenodo
+    year: 2026
+    license: CC-BY-4.0

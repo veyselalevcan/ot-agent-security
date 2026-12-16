@@ -9,5 +9,18 @@
     }
   ],
   "license": "Apache-2.0",
-  "keywords": ["LLM agents", "prompt injection", "operational technology", "industrial control systems", "layered defence"]
+  "keywords": [
+    "LLM agents",
+    "prompt injection",
+    "operational technology",
+    "industrial control systems",
+    "layered defence"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25295006",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ]
 }
